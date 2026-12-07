@@ -9,17 +9,22 @@
 
 ## Guest access
 - [x] Resume Lovable Cloud with the user's permission.
-- [ ] Add temporary guest sessions and protected guest AI access without creating accounts.
-- [ ] Add guest option to sign-in, homepage, DoseAI and comparison; keep account saves private.
-- [ ] Verify guest prescription, chat/report and comparison flows, security checks, and mobile layout.
-- [ ] Deliver a complete, reusable website-creation prompt covering the whole product.
+- [x] Add temporary guest sessions and protected guest AI access without creating accounts.
+- [x] Add guest option to sign-in, homepage, DoseAI and comparison; keep account saves private.
+- [ ] Verify guest prescription, chat/report and comparison flows: blocked by unreachable hosted database; guest button returns a safe unavailable message. Desktop/mobile layout checked.
+- [x] Deliver a complete, reusable website-creation prompt covering the whole product.
 
 ## Pharmacy business platform
-- [ ] Inspect database, accounts, AI completion flow and payment infrastructure; explain integration and conflicts.
+- [x] Inspect existing code, generated database structure, accounts and AI flow; explain integration and conflicts. Live database queries fail, so schema/account existence remains unverified.
 - [ ] Add configurable pharmacy plans, secure pharmacy/staff access and owner-only administration.
-- [ ] Track completed consultations once, keep an auditable usage ledger, and aggregate patient engagement privately.
-- [ ] Build pharmacy overview, analytics, billing/settings and administrator overview, pharmacies/pricing/revenue.
-- [ ] Prepare Stripe subscriptions, invoices, metered usage and verified webhooks in test only (await payment setup approval).
-- [ ] Prepare disabled KnowDose Plus membership without restricting existing patient features.
-- [ ] Add installable mobile support without caching medical or authentication data.
-- [ ] Test pricing/access/completion rules and verify real dashboard flows without production mock data.
+  - Owner account supplied; verify it exists before granting access (blocked by unavailable database connection).
+- [ ] Track completed consultations once, keep an auditable usage ledger, and aggregate patient engagement privately (blocked by unavailable database connection).
+- [ ] Build pharmacy overview, analytics, billing/settings and administrator overview, pharmacies/pricing/revenue (blocked by verified schema/access foundation).
+- [ ] Connect an approved UK provider for subscriptions, invoices, usage and verified webhooks in test only.
+  - Test setup approved; user now requests a UK-accessible alternative to Stripe. Research provider eligibility and connection requirements; real payments remain disabled.
+  - Pharmacy invitation links confirmed for consultation attribution.
+- [x] Prepare disabled KnowDose Plus pricing and flags without restricting existing patient features.
+- [x] Add manifest-only installation support using existing branding, with no medical/authentication caching; manifest/icons and desktop/mobile layout verified. Device installation remains unverified.
+- [x] Add and run 17 tests for initial pricing, estimates, unique completion/active-user calculations, pharmacy attribution and disabled billing/guest account-save rules.
+- [ ] Verify real pharmacy/administrator flows (blocked by database availability and owner role assignment).
+- [ ] Persist configurable pricing and allowances (initial calculation module tested; live database integration blocked).

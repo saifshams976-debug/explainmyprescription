@@ -32,6 +32,9 @@ export const Route = createRootRoute({
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
+      { name: "theme-color", content: "#008FCB" },
+      { name: "apple-mobile-web-app-capable", content: "yes" },
+      { name: "apple-mobile-web-app-title", content: "Knowdose" },
       { title: "Knowdose" },
       { name: "description", content: "Understand your medication in seconds. Get simple, personalised explanations of your prescription, side effects, and how to take it safely." },
       { name: "author", content: "Lovable" },
@@ -44,6 +47,9 @@ export const Route = createRootRoute({
       { name: "twitter:description", content: "Understand your medication in seconds. Get simple, personalised explanations of your prescription, side effects, and how to take it safely." },
     ],
     links: [
+      { rel: "manifest", href: "/manifest.webmanifest" },
+      { rel: "apple-touch-icon", href: "/icon-180.png" },
+      { rel: "icon", href: "/favicon.ico" },
       { rel: "preconnect", href: "https://fonts.googleapis.com" },
       { rel: "preconnect", href: "https://fonts.gstatic.com", crossOrigin: "anonymous" },
       {
