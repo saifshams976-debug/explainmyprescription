@@ -1,5 +1,11 @@
 # Roadmap — KnowDose AI Consultation
 
+## Current app delivery
+- [ ] Resume Lovable Cloud with the user's new permission and verify readiness.
+- [ ] Build usable pharmacy and owner screens into the existing app, with an interactive cost estimator and honest unavailable states.
+- [ ] Connect real commercial records when the hosted database is reachable; keep live payments disabled.
+- [ ] Check desktop/mobile navigation and cost estimation.
+
 - [x] Server functions `consultationTurn` / `consultationReport` (auth-gated, input caps, emergency detection)
 - [x] DB table `consultation_reports` (save/delete reports, RLS per user)
 - [x] `/consultation` route: consent → chat thread → report view → saved reports
